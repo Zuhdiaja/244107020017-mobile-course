@@ -23,6 +23,8 @@ plugins {
     id("org.jetbrains.kotlin.android") version "2.4.0" apply false
     // Plugin Google Services: membaca google-services.json untuk Firebase.
     id("com.google.gms.google-services") version "4.5.0" apply false
+    // Minggu 14: upload mapping/symbol Crashlytics saat build release.
+    id("com.google.firebase.crashlytics") version "3.0.7" apply false
 }
 
 include(":app")

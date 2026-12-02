@@ -1,0 +1,37 @@
+﻿{
+    "generatedAt":  "2026-12-02T23:53:49+07:00",
+    "commit":  "b01b6ca6b30781e1c77cee1f4fee2b18f10c7472",
+    "branch":  "feat/week14-deployment",
+    "workingTreeDirty":  true,
+    "versionName":  "1.0.0",
+    "versionCode":  "3",
+    "applicationId":  "com.example.u_06_week_6_authentication_security_fcm",
+    "artifacts":  [
+                      {
+                          "file":  "app-release.apk",
+                          "bytes":  54260105,
+                          "sizeMB":  51.75,
+                          "sha256":  "032669f7bff54433f59a025d62f06da2f6ad4871011f9e3ee575c78e13828838",
+                          "path":  "build/app/outputs/flutter-apk/app-release.apk"
+                      },
+                      {
+                          "file":  "app-release.aab",
+                          "bytes":  54117369,
+                          "sizeMB":  51.61,
+                          "sha256":  "4241ba29456acf3e53ef3046bc3d11ca5a6e7a1383d1bc24156d3cdb3d54330d",
+                          "path":  "build/app/outputs/bundle/release/app-release.aab"
+                      }
+                  ],
+    "steps":  [
+                  {
+                      "label":  "flutter build apk --release",
+                      "exit":  0,
+                      "seconds":  105
+                  },
+                  {
+                      "label":  "flutter build appbundle --release",
+                      "exit":  0,
+                      "seconds":  116
+                  }
+              ]
+}

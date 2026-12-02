@@ -1,0 +1,190 @@
+﻿12-02 23:41:57.650   896   896 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-02 23:41:57.656   896   896 I AndroidRuntime: Using default boot image
+12-02 23:41:57.656   896   896 I AndroidRuntime: Leaving lock profiling enabled
+12-02 23:41:57.822   896   896 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-02 23:41:57.928   896   896 I AndroidRuntime: VM exiting with result code 0.
+12-02 23:41:58.036 32711   923 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+12-02 23:41:58.058 32711   923 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).
+12-02 23:41:58.075 32711 32711 D FirebaseSessions: App foregrounded on com.example.u_06_week_6_authentication_security_fcm
+12-02 23:41:58.075 32711 32711 D FirebaseSessions: Process com.example.u_06_week_6_authentication_security_fcm is stale
+12-02 23:41:58.083 32711 32724 D FirebaseSessions: Cold app start detected
+12-02 23:41:58.083 32711 32724 D FirebaseSessions: Process com.example.u_06_week_6_authentication_security_fcm is stale
+12-02 23:41:58.085 32711 32723 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+12-02 23:41:58.086 32711 32723 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+12-02 23:41:58.087 32711 32723 D FirebaseSessions: Session Event Type: SESSION_START
+12-02 23:41:58.088 32711 32723 D FirebaseSessions: Successfully logged Session Start event.
+12-02 23:41:58.099 32711 32734 D FirebaseCrashlytics: App Quality Sessions session changed: SessionDetails(sessionId=6ffade50005b4eb8a5b835536c2bfb58)
+12-02 23:41:58.100 32711 32734 D FirebaseSessions: Notified CRASHLYTICS of new session 6ffade50005b4eb8a5b835536c2bfb58
+12-02 23:41:58.101 32711   939 V FirebaseCrashlytics: Analytics listener received message. ID: 3, Extras: Bundle[{params=Bundle[mParcelledData.dataSize=108], name=_vs, timestampInMillis=1796229718080}]
+12-02 23:41:58.234  8648   947 V FA-SVC  : Populate EES config from database on cache miss. appId: com.example.u_06_week_6_authentication_security_fcm
+12-02 23:41:58.234  8648   947 V FA-SVC  : Parsed config. version, gmp_app_id: 1791453421887124, 1:205882060870:android:dd61b395a60ec2f6445a47
+12-02 23:41:58.234  8648   947 V FA-SVC  : EES not loaded for: com.example.u_06_week_6_authentication_security_fcm
+12-02 23:41:58.235  8648   947 V FA-SVC  : Logging event: origin=auto,name=screen_view(_vs),params=Bundle[{ga_event_origin(_o)=auto, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=8066635349421594208}]
+12-02 23:41:58.259  8648   947 V FA-SVC  : Upload scheduled in approximately ms: 500
+12-02 23:41:58.259  8648   947 V FA-SVC  : Scheduling upload, millis: 500
+12-02 23:41:58.259  8648   947 V FA-SVC  : Background event processing time, ms: 24
+12-02 23:41:58.291 32711 32711 I flutter : Mendaftarkan device, token FCM: f7ucvfOkReiJ...
+12-02 23:41:58.354 32711 32711 I flutter : Gagal kirim token ke backend: Tidak dapat terhubung ke server. Periksa koneksi internet.
+12-02 23:41:58.761  8648   947 V FA-SVC  : Unscheduling upload
+12-02 23:41:58.762  8648   947 V FA-SVC  : Starting upload from DelayedRunnable
+12-02 23:41:58.779  8648   947 V FA-SVC  : Setting user property: non_personalized_ads(_npa), 0
+12-02 23:41:58.786  8648   947 V FA-SVC  : Bundling raw events. appId, hasRealtimeData, totalEvents: com.example.u_06_week_6_authentication_security_fcm, false, 1
+12-02 23:41:58.787  8648   947 V FA-SVC  : Saving bundle, size: 842
+12-02 23:41:58.802  8648   947 D FA-SVC  : Uploading events. Elapsed time since last upload attempt (ms): 504
+12-02 23:41:58.805  8648   947 V FA-SVC  : dsid is cleared due to data control: com.example.u_06_week_6_authentication_security_fcm
+12-02 23:41:58.807  8648   947 V FA-SVC  : Uploading data. app, uncompressed size, data: com.example.u_06_week_6_authentication_security_fcm, 636, 
+12-02 23:41:58.807  8648   947 V FA-SVC  : batch {
+12-02 23:41:58.807  8648   947 V FA-SVC  :   bundle {
+12-02 23:41:58.807  8648   947 V FA-SVC  :     protocol_version: 1
+12-02 23:41:58.807  8648   947 V FA-SVC  :     platform: android
+12-02 23:41:58.807  8648   947 V FA-SVC  :     gmp_version: 196014
+12-02 23:41:58.807  8648   947 V FA-SVC  :     uploading_gmp_version: 264633
+12-02 23:41:58.807  8648   947 V FA-SVC  :     dynamite_version: 220
+12-02 23:41:58.807  8648   947 V FA-SVC  :     config_version: 1791453421887124
+12-02 23:41:58.807  8648   947 V FA-SVC  :     gmp_app_id: 1:205882060870:android:dd61b395a60ec2f6445a47
+12-02 23:41:58.807  8648   947 V FA-SVC  :     app_id: com.example.u_06_week_6_authentication_security_fcm
+12-02 23:41:58.807  8648   947 V FA-SVC  :     app_version: 1.0.0
+12-02 23:41:58.807  8648   947 V FA-SVC  :     app_version_major: 3
+12-02 23:41:58.807  8648   947 V FA-SVC  :     firebase_instance_id: f7ucvfOkReiJrIqM9UPMi5
+12-02 23:41:58.807  8648   947 V FA-SVC  :     dev_cert_hash: 3119320609411688885
+12-02 23:41:58.807  8648   947 V FA-SVC  :     app_store: manual_install
+12-02 23:41:58.807  8648   947 V FA-SVC  :     upload_timestamp_millis: 1796229718762
+12-02 23:41:58.807  8648   947 V FA-SVC  :     start_timestamp_millis: 1796229718080
+12-02 23:41:58.807  8648   947 V FA-SVC  :     end_timestamp_millis: 1796229718080
+12-02 23:41:58.807  8648   947 V FA-SVC  :     previous_bundle_start_timestamp_millis: 1796229661725
+12-02 23:41:58.807  8648   947 V FA-SVC  :     previous_bundle_end_timestamp_millis: 1796229661725
+12-02 23:41:58.807  8648   947 V FA-SVC  :     app_instance_id: dfe0f420ea188eed19d2678af86da9d2
+12-02 23:41:58.807  8648   947 V FA-SVC  :     resettable_device_id: 1b366a60-d757-49b4-8ae5-d8905552910d
+12-02 23:41:58.807  8648   947 V FA-SVC  :     ds_id: 
+12-02 23:41:58.807  8648   947 V FA-SVC  :     limited_ad_tracking: false
+12-02 23:41:58.807  8648   947 V FA-SVC  :     os_version: 14
+12-02 23:41:58.807  8648   947 V FA-SVC  :     device_model: CPH2363
+12-02 23:41:58.807  8648   947 V FA-SVC  :     user_default_language: in-id
+12-02 23:41:58.807  8648   947 V FA-SVC  :     time_zone_offset_minutes: 420
+12-02 23:41:58.807  8648   947 V FA-SVC  :     bundle_sequential_index: 21
+12-02 23:41:58.807  8648   947 V FA-SVC  :     delivery_index: 20
+12-02 23:41:58.807  8648   947 V FA-SVC  :     service_upload: true
+12-02 23:41:58.807  8648   947 V FA-SVC  :     health_monitor: 
+12-02 23:41:58.807  8648   947 V FA-SVC  :     consent_signals: G1--
+12-02 23:41:58.807  8648   947 V FA-SVC  :     is_dma_region: false
+12-02 23:41:58.807  8648   947 V FA-SVC  :     consent_diagnostics: 19911
+12-02 23:41:58.807  8648   947 V FA-SVC  :     target_os_version: 36
+12-02 23:41:58.807  8648   947 V FA-SVC  :     user_property {
+12-02 23:41:58.807  8648   947 V FA-SVC  :       set_timestamp_millis: 1796227313396
+12-02 23:41:58.807  8648   947 V FA-SVC  :       name: first_open_time(_fot)
+12-02 23:41:58.807  8648   947 V FA-SVC  :       string_value: 
+12-02 23:41:58.807  8648   947 V FA-SVC  :       int_value: 1796230800000
+12-02 23:41:58.807  8648   947 V FA-SVC  :     }
+12-02 23:41:58.807  8648   947 V FA-SVC  :     user_property {
+12-02 23:41:58.807  8648   947 V FA-SVC  :       set_timestamp_millis: 1796227313396
+12-02 23:41:58.807  8648   947 V FA-SVC  :       name: first_open_after_install(_fi)
+12-02 23:41:58.807  8648   947 V FA-SVC  :       string_value: 
+12-02 23:41:58.807  8648   947 V FA-SVC  :       int_value: 0
+12-02 23:41:58.807  8648   947 V FA-SVC  :     }
+12-02 23:41:58.807  8648   947 V FA-SVC  :     user_property {
+12-02 23:41:58.807  8648   947 V FA-SVC  :       set_timestamp_millis: 1796227313558
+12-02 23:41:58.807  8648   947 V FA-SVC  :       name: ga_session_number(_sno)
+12-02 23:41:58.807  8648   947 V FA-SVC  :       string_value: 
+12-02 23:41:58.807  8648   947 V FA-SVC  :       int_value: 1
+12-02 23:41:58.807  8648   947 V FA-SVC  :     }
+12-02 23:41:58.807  8648   947 V FA-SVC  :     user_property {
+12-02 23:41:58.807  8648   947 V FA-SVC  :       set_timestamp_millis: 1796227313558
+12-02 23:41:58.807  8648   947 V FA-SVC  :       name: ga_session_id(_sid)
+12-02 23:41:58.807  8648   947 V FA-SVC  :       string_value: 
+12-02 23:41:58.807  8648   947 V FA-SVC  :       int_value: 1796227313
+12-02 23:41:58.807  8648   947 V FA-SVC  :     }
+12-02 23:41:58.807  8648   947 V FA-SVC  :     user_property {
+12-02 23:41:58.807  8648   947 V FA-SVC  :       set_timestamp_millis: 1796229718777
+12-02 23:41:58.807  8648   947 V FA-SVC  :       name: lifetime_user_engagement(_lte)
+12-02 23:41:58.807  8648   947 V FA-SVC  :       string_value: 
+12-02 23:41:58.807  8648   947 V FA-SVC  :       int_value: 1395988
+12-02 23:41:58.807  8648   947 V FA-SVC  :     }
+12-02 23:41:58.807  8648   947 V FA-SVC  :     user_property {
+12-02 23:41:58.807  8648   947 V FA-SVC  :       set_timestamp_millis: 1796229718777
+12-02 23:41:58.807  8648   947 V FA-SVC  :       name: session_user_engagement(_se)
+12-02 23:41:58.807  8648   947 V FA-SVC  :       string_value: 
+12-02 23:41:58.807  8648   947 V FA-SVC  :       int_value: 1395987
+12-02 23:41:58.807  8648   947 V FA-SVC  :     }
+12-02 23:41:58.807  8648   947 V FA-SVC  :     user_property {
+12-02 23:41:58.807  8648   947 V FA-SVC  :       set_timestamp_millis: 1796229718779
+12-02 23:41:58.807  8648   947 V FA-SVC  :       name: non_personalized_ads(_npa)
+12-02 23:41:58.807  8648   947 V FA-SVC  :       string_value: 
+12-02 23:41:58.807  8648   947 V FA-SVC  :       int_value: 0
+12-02 23:41:58.807  8648   947 V FA-SVC  :     }
+12-02 23:41:58.807  8648   947 V FA-SVC  :     event {
+12-02 23:41:58.807  8648   947 V FA-SVC  :       name: screen_view(_vs)
+12-02 23:41:58.807  8648   947 V FA-SVC  :       timestamp_millis: 1796229718080
+12-02 23:41:58.807  8648   947 V FA-SVC  :       corrected_timestamp_millis: 1796229718403
+12-02 23:41:58.807  8648   947 V FA-SVC  :       previous_timestamp_millis: 1796229516139
+12-02 23:41:58.807  8648   947 V FA-SVC  :       param {
+12-02 23:41:58.807  8648   947 V FA-SVC  :         name: ga_event_origin(_o)
+12-02 23:41:58.807  8648   947 V FA-SVC  :         string_value: auto
+12-02 23:41:58.807  8648   947 V FA-SVC  :       }
+12-02 23:41:58.807  8648   947 V FA-SVC  :       param {
+12-02 23:41:58.807  8648   947 V FA-SVC  :         name: _r
+12-02 23:41:58.807  8648   947 V FA-SVC  :         int_value: 1
+12-02 23:41:58.807  8648   947 V FA-SVC  :       }
+12-02 23:41:58.807  8648   947 V FA-SVC  :       param {
+12-02 23:41:58.807  8648   947 V FA-SVC  :         name: ga_screen_class(_sc)
+12-02 23:41:58.807  8648   947 V FA-SVC  :         string_value: MainActivity
+12-02 23:41:58.807  8648   947 V FA-SVC  :       }
+12-02 23:41:58.807  8648   947 V FA-SVC  :       param {
+12-02 23:41:58.807  8648   947 V FA-SVC  :         name: ga_screen_id(_si)
+12-02 23:41:58.807  8648   947 V FA-SVC  :         int_value: 8066635349421594208
+12-02 23:41:58.807  8648   947 V FA-SVC  :       }
+12-02 23:41:58.807  8648   947 V FA-SVC  :       param {
+12-02 23:41:58.807  8648   947 V FA-SVC  :         name: _dbg
+12-02 23:41:58.807  8648   947 V FA-SVC  :         int_value: 1
+12-02 23:41:58.807  8648   947 V FA-SVC  :       }
+12-02 23:41:58.807  8648   947 V FA-SVC  :     }
+12-02 23:41:58.807  8648   947 V FA-SVC  :   }
+12-02 23:41:58.807  8648   947 V FA-SVC  : } // End-of-batch
+12-02 23:41:58.807  8648   947 V FA-SVC  : Uploading bundle with GmsCore network library. app: com.example.u_06_week_6_authentication_security_fcm
+12-02 23:41:58.809  8648   947 V FA-SVC  : Not stopping services. fetch, network, upload: false, true, false
+12-02 23:41:59.082  8648   986 V FA-SVC  : Gms url request successful. app: com.example.u_06_week_6_authentication_security_fcm, GOOGLE_ANALYTICS
+12-02 23:41:59.084  8648   947 V FA-SVC  : Network upload successful with code, uploadAttempted: 204, true
+12-02 23:41:59.088  8648   947 V FA-SVC  : Upload scheduled in approximately ms: 3599997
+12-02 23:41:59.088  8648   947 V FA-SVC  : Scheduling upload, millis: 3599997
+12-02 23:41:59.088  8648   947 V FA-SVC  : Successful upload. Got network response. code, size: 204, 0
+12-02 23:41:59.100  8648   947 V FA-SVC  : Nothing to upload or uploading impossible
+12-02 23:41:59.101  8648   947 V FA-SVC  : Unscheduling upload
+12-02 23:41:59.104  8648   947 V FA-SVC  : Stopping uploading service(s)
+12-02 23:42:22.397  1094  1299 D FirebaseSessions: Dependency to CRASHLYTICS added.
+12-02 23:42:22.423  1094  1299 I FirebaseCrashlytics: Initializing Firebase Crashlytics 20.0.3 for com.twitter.android
+12-02 23:42:22.444  1094  1299 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+12-02 23:42:22.451  1094  1299 D FirebaseCrashlytics: AnalyticsConnector now available.
+12-02 23:42:22.453  1094  1299 D FirebaseCrashlytics: Registered Firebase Analytics listener.
+12-02 23:42:22.453  1094  1299 D FirebaseSessions: Subscriber CRASHLYTICS registered.
+12-02 23:42:22.464  1094  1299 D FirebaseCrashlytics: Could not find resources: 0 0 0
+12-02 23:42:22.464  1094  1299 D FirebaseCrashlytics: Mapping file ID is: 2bf1d8ee94c24df39b18f6fad89fb836
+12-02 23:42:22.465  1094  1299 V FirebaseCrashlytics: Installer package name is: com.android.vending
+12-02 23:42:22.468  1094  1299 D FirebaseCrashlytics: Checking for cached settings...
+12-02 23:42:22.471  1094  1299 D FirebaseCrashlytics: Loaded cached settings: {"settings_version":3,"cache_duration":166584,"features":{"collect_logged_exceptions":true,"collect_reports":true,"collect_analytics":false,"prompt_enabled":false,"push_enabled":false,"firebase_crashlytics_enabled":false,"collect_anrs":true,"collect_metric_kit":false,"collect_build_ids":true},"app":{"status":"activated","update_required":false,"report_upload_variant":2,"native_report_upload_variant":2},"fabric":{"org_id":"504a5614d9479e6b6c000011","bundle_id":"com.twitter.android"},"on_demand_upload_rate_per_minute":10,"on_demand_backoff_base":1.2,"on_demand_backoff_step_duration_seconds":60,"app_quality":{"sessions_enabled":true,"sampling_rate":1,"session_timeout_seconds":1800},"on_demand_thread_recording_suspension_enabled":true,"expires_at":1796331856530}
+12-02 23:42:22.472  1094  1299 V FirebaseCrashlytics: Returning cached settings.
+12-02 23:42:22.485  1094  1299 D FirebaseCrashlytics: Registering RemoteConfig Rollouts subscriber
+12-02 23:42:22.495  1094  1299 D FirebaseCrashlytics: Successfully configured exception handler.
+12-02 23:42:22.495  1094  1299 D FirebaseCrashlytics: Initializing Crashlytics blocked main for 74 ms
+12-02 23:42:22.498  1094  1383 D FirebaseCrashlytics: Opening a new session with ID 6B104A6E01DF00010446D31FBC5B4296
+12-02 23:42:22.498  1094  1383 V FirebaseCrashlytics: Determining Crashlytics installation ID...
+12-02 23:42:22.498  1094  1383 V FirebaseCrashlytics: Cached Firebase Installation ID: e8yZ3zMsQGy7OyFpjrklgk
+12-02 23:42:22.498  1094  1383 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+12-02 23:42:22.511  1094  1383 V FirebaseCrashlytics: Fetched Firebase Installation ID: e8yZ3zMsQGy7OyFpjrklgk
+12-02 23:42:22.511  1094  1383 V FirebaseCrashlytics: Install IDs: InstallIds{crashlyticsInstallId=41e9f971ccf44bcc8dc0212aca5aef6b, firebaseInstallationId=e8yZ3zMsQGy7OyFpjrklgk, firebaseAuthenticationToken=null}
+12-02 23:42:22.520  1094  1383 V FirebaseCrashlytics: Deferring native open session: 6B104A6E01DF00010446D31FBC5B4296
+12-02 23:42:22.539  1094  1383 V FirebaseCrashlytics: Initialization marker file was created.
+12-02 23:42:22.539  1094  1383 D FirebaseCrashlytics: Registered Firebase Analytics event receiver for breadcrumbs
+12-02 23:42:22.540  1094  1383 D FirebaseCrashlytics: Read version control info from string resource
+12-02 23:42:22.541  1094  1383 I FirebaseCrashlytics: Saved version control info
+12-02 23:42:22.541  1094  1383 V FirebaseCrashlytics: Finalizing previously open sessions.
+12-02 23:42:22.546  1094  1383 D FirebaseCrashlytics: No userId set for session 6B0FD23F01350001525148C6C4D6F176
+12-02 23:42:22.547  1094  1383 V FirebaseCrashlytics: No relevant ApplicationExitInfo occurred during session: 6B0FD23F01350001525148C6C4D6F176
+12-02 23:42:22.548  1094  1383 V FirebaseCrashlytics: Finalizing report for session 6B0FD23F01350001525148C6C4D6F176
+12-02 23:42:22.548  1094  1383 V FirebaseCrashlytics: Session 6B0FD23F01350001525148C6C4D6F176 has no events.
+12-02 23:42:22.549  1094  1383 V FirebaseCrashlytics: Closed all previously open sessions.
+12-02 23:42:22.549  1094  1383 V FirebaseCrashlytics: No crash reports are available to be sent.
+12-02 23:42:22.574  1094  1299 D FirebaseSessions: Initializing Firebase Sessions 3.0.3.
+12-02 23:42:22.576  1094  1383 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+12-02 23:42:22.604  1094  1390 D FirebaseCrashlytics: App Quality Sessions session changed: SessionDetails(sessionId=15a3af727baf4d7aa7810fd47874340d)
+12-02 23:42:22.604  1094  1390 D FirebaseSessions: Notified CRASHLYTICS of new session 15a3af727baf4d7aa7810fd47874340d
+12-02 23:42:22.638  1094  1094 D FirebaseCrashlytics: Crashlytics automatic data collection ENABLED by API.
+12-02 23:42:22.737  8648   947 V FA-SVC  : Parsed config. version, gmp_app_id: 1795514101964126, 1:49625052041:android:cc5f6af4987e5c02

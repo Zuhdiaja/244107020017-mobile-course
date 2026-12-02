@@ -1,5 +1,8 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/telemetry.dart';
 import '../../data/datasources/api_key_store.dart';
 import '../../data/datasources/gemini_api_client.dart';
 import '../../data/repositories/assistant_repository_impl.dart';
@@ -107,6 +110,22 @@ class AssistantChatNotifier extends Notifier<AssistantChatState> {
     final result = await ref
         .read(askAssistantProvider)
         .call(question: trimmed, contextLines: contextLines);
+
+    // Minggu 14: satu-satunya event Analytics di alur ini. Yang dicatat
+    // hanya nama layar dan hasilnya — teks pertanyaan, jumlah karakter,
+    // maupun identitas pengguna tidak pernah dikirim (lihat AppEvents).
+    // Tidak di-await: pencatatan tidak boleh menunda tampilnya balasan.
+    unawaited(
+      ref
+          .read(telemetryProvider)
+          .logEvent(
+            AppEvents.assistantQuestionSent,
+            parameters: {
+              'screen_name': 'assistant',
+              'result': result.failure == null ? 'ok' : 'failure',
+            },
+          ),
+    );
 
     if (result.failure != null) {
       state = state.copyWith(isSending: false, error: result.failure!.message);

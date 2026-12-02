@@ -2,6 +2,8 @@ plugins {
     id("com.android.application")
     // Plugin Google Services untuk Firebase (google-services.json).
     id("com.google.gms.google-services")
+    // Minggu 14: Crashlytics (upload mapping untuk stack trace yang terbaca).
+    id("com.google.firebase.crashlytics")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
 }
