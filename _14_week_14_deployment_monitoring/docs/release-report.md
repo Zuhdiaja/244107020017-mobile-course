@@ -20,7 +20,8 @@ aturan data), [`ai-log-review.md`](ai-log-review.md) (pemakaian AI).
 | Event Analytics terkirim | ✅ 2 event, parameter bersih | bagian 5 |
 | Error non-fatal | ✅ tercatat | bagian 5 |
 | Crash fatal | ✅ tercatat | bagian 5 |
-| Distribusi ke tester | ⛔ **belum** — menunggu `firebase login` | bagian 6 |
+| Distribusi ke tester | ✅ release `1.0.0 (3)` terkirim | bagian 6 |
+| Instalasi dari App Distribution | ✅ dipasang oleh Chrome, hash cocok | `docs/evidence/install-from-appdistribution.md` |
 | Verifikasi dashboard | ⛔ **belum** — butuh login Firebase Console | bagian 7 |
 | CI pada PR | ⏳ belum — branch sudah di-push, PR belum dibuat | bagian 6.1 |
 
@@ -80,14 +81,56 @@ Minggu 14 dan `b01b6ca` yang hanya menyentuh berkas dokumentasi/alat, bukan
 Build ditandatangani **debug keystore** (warisan Minggu 13): layak uji internal,
 bukan Play Store.
 
+### 3.0 Nama aplikasi masih warisan Minggu 6
+
+Bukti yang bisa diperiksa ulang:
+
+```text
+$ aapt2 dump badging app-release.apk
+package: name='com.example.u_06_week_6_authentication_security_fcm' versionCode='3' versionName='1.0.0'
+application-label:'_06_week_6_authentication_security_fcm'
+```
+
+Bandingkan dengan project asal Minggu 6:
+
+| | Minggu 6 | Yang dideploy |
+| --- | --- | --- |
+| `pubspec.yaml` `name` | `_06_week_6_authentication_security_fcm` | `week12_testing_quality_assurance` |
+| `pubspec.yaml` `version` | `1.0.0+1` | `1.0.0+3` |
+| `android:label` | `_06_week_6_authentication_security_fcm` | `_06_week_6_authentication_security_fcm` |
+
+Artinya: **kode yang dideploy adalah Minggu 14** (`versionCode 3`, 139 test,
+Crashlytics 20.1.1), tetapi **nama dan `applicationId`-nya warisan Minggu 6**,
+karena project disalin maju setiap minggu tanpa mengganti identitas Android.
+
+Konsekuensi praktis:
+
+- Di HP tester, ikon tertulis `_06_week_6_authentication_security_fcm`. Ini
+  membuat beta terlihat seperti rilis Minggu 6 — laporan tester bisa salah
+  merujuk versi.
+- `applicationId` tidak bisa diganti sembarangan: Firebase mengenali aplikasi
+  dari package name, jadi menggantinya berarti mendaftarkan app Android baru
+  dan mengunduh `google-services.json` baru, lalu distribusi ulang.
+- Mengganti `android:label` saja **aman** dan tidak menyentuh Firebase. Itu
+  perbaikan kosmetik yang disarankan sebelum beta diperluas.
+
 ### 3.1 Bukti build beta berbeda dari build uji
 
-Setelah APK beta dipasang (`adb install -r`), long-press pada judul "Beranda"
-**tidak** membuka menu alat uji — screenshot
-`docs/evidence/screenshots/12-beta-tanpa-alat-uji.png`. Ini membuktikan cabang
-`kTelemetryTestTools` benar-benar dibuang compiler pada build tanpa
-`--dart-define=TELEMETRY_TEST_TOOLS=true`, sehingga tester tidak bisa
-menjatuhkan aplikasi dengan sengaja.
+Pemeriksaan dilakukan pada dua build: APK yang dipasang lewat `adb` dan APK
+yang diunduh dari App Distribution. Pada keduanya, long-press judul "Beranda"
+**tidak** membuka menu alat uji.
+
+Screenshot pemeriksaan itu sengaja tidak disertakan karena hasilnya identik
+dengan layar Beranda biasa — tidak ada perubahan visual yang bisa difoto,
+sehingga gambar tersebut tidak menambah bukti apa pun.
+
+Yang menopang klaim ini adalah struktur kode, bukan gambar:
+`kTelemetryTestTools` dideklarasikan sebagai
+`const bool.fromEnvironment('TELEMETRY_TEST_TOOLS')`, jadi cabang menu uji
+dibuang compiler pada build tanpa `--dart-define=TELEMETRY_TEST_TOOLS=true`.
+`test/telemetry_test.dart` juga mengunci bahwa provider default adalah
+`NoopTelemetry`, sehingga build tanpa flag tidak punya jalan menuju Crashlytics
+dari menu uji.
 
 Verifikasi tambahan: `getprop debug.firebase.analytics.app` mengembalikan
 kosong setelah properti debug di-reset, jadi perangkat tidak lagi dalam mode
@@ -184,8 +227,10 @@ V FirebaseCrashlytics: Persisting fatal event for session <SESSION>
 Setelah aplikasi dibuka ulang, proses baru menjalankan Crashlytics dan
 mengambil sesi baru — prasyarat agar laporan terkirim.
 
-Bukti mentah: `docs/evidence/logcat/step1..step6-*.txt` dan 11 screenshot di
-`docs/evidence/screenshots/`.
+Bukti mentah: `docs/evidence/logcat/step1..step6-*.txt` dan 12 screenshot di
+`docs/evidence/screenshots/` (nomor 01–08, 11, 13, 15, 16). Screenshot 09, 10,
+12, dan 14 dihapus karena gambarnya sama dengan layar lain — bukti untuk event
+dan crash tetap tersedia dalam berkas logcat di atas.
 
 ---
 
@@ -205,26 +250,43 @@ CI akan berjalan otomatis begitu PR ke `main` dibuat. Yang akan diuji sama
 persis dengan yang dijalankan lokal: format, `flutter analyze --fatal-infos`,
 139 test, build APK + AAB.
 
-### 6.2 Distribusi ke tester
+### 6.2 Distribusi ke tester — **berhasil**
 
-**Status: belum dijalankan.** Firebase CLI 15.37.0 sudah terpasang, tetapi
-`firebase login:list` menjawab:
+Dijalankan 3 Desember 2026 00:24 WIB setelah `firebase login` sebagai
+`yudazuhdi21@gmail.com`.
+
+| Yang dicatat | Nilai |
+| --- | --- |
+| Release | **`1.0.0 (3)`** |
+| Release ID | `07k5dn71r7910` |
+| APK terunggah | 51,75 MB, SHA-256 `032669f7bff54433f59a025d62f06da2f6ad4871011f9e3ee575c78e13828838` |
+| Tester | `yudazuhdi21@gmail.com` (terdaftar, `Last Activity Time` 00:24:49) |
+| Status CLI | `uploaded new release`, `added release notes`, `distributed to testers/groups` |
+
+Bukti bahwa berkas yang dibagikan **sama** dengan yang diuji di perangkat: URL
+unduhan Firebase memuat hash APK itu sendiri —
 
 ```text
-!  No authorized accounts, run "firebase login"
+.../binaries/032669f7bff54433f59a025d62f06da2f6ad4871011f9e3ee575c78e13828838/app.apk
 ```
 
-Login memerlukan browser dan akun Google pemilik project `campus-notify-zuhdi`,
-sehingga tidak bisa dijalankan otomatis di sini. Perintah yang akan dipakai
-begitu login selesai:
+Hash tersebut identik dengan `apkSha256` di
+`docs/evidence/app-distribution.json` dan dengan APK yang dipasang lewat `adb`
+pada bagian 5. Jadi tidak ada kemungkinan "yang diuji build A, yang dibagikan
+build B".
 
-```powershell
-powershell -ExecutionPolicy Bypass -File _14_week_14_deployment_monitoring\tool\distribute.ps1 `
-    -Testers "email-tester@gmail.com"
+Tautan tester:
+
+```text
+https://appdistribution.firebase.google.com/testerapps/1:205882060870:android:dd61b395a60ec2f6445a47/releases/07k5dn71r7910
 ```
 
-Skrip itu mencatat commit, SHA-256 APK, daftar tester, dan keluaran console ke
-`docs/evidence/app-distribution.json`.
+**Sudah dibuktikan:** instalasi dari tautan tersebut di perangkat tester.
+Halaman rilis menampilkan `1.0.0 (3)` berlabel "Terbaru" dengan tombol
+**Download**, berkas `app.apk` (54,26 MB) tersimpan di folder Download, dan
+paket terpasang dengan `installerPackageName=com.android.chrome` — bukan
+`null` seperti pada `adb install`. Hash APK yang terunduh juga identik dengan
+artefak yang diuji. Rincian: `docs/evidence/install-from-appdistribution.md`.
 
 ### Mengapa bukan Play Console Internal testing
 
@@ -267,30 +329,39 @@ tanpa melihat dashboard berarti mengarang.
 | 3 | `google-services.json` tanpa entri `analytics_service` | dugaan awal: Analytics mati | **Terbantah**: `App measurement initialized` muncul; sisa pertanyaan ada di dashboard |
 | 4 | Peringatan KGP pada plugin Firebase | build akan gagal di Flutter mendatang | Utang teknis, bukan blocker beta |
 | 5 | AGP 9 tidak menulis `output-metadata.json` di folder output | skrip bukti sempat gagal | Skrip diubah memakai `aapt2 dump badging` |
+| 6 | Nama aplikasi & `applicationId` masih warisan Minggu 6 (`_06_week_6_authentication_security_fcm`) | di HP tester ikon tertulis `_06_week_6_...`, membingungkan; terlihat seperti rilis Minggu 6 | **Kosmetik, bukan blocker**: kode tetap Minggu 14 (`1.0.0+3`). Label perlu diganti sebelum beta diperluas |
 
-**Keputusan untuk perluasan distribusi: TAHAN** sampai tiga syarat terpenuhi:
+**Keputusan untuk perluasan distribusi: TAHAN** sampai dua syarat terpenuhi:
 
-1. distribusi App Distribution benar-benar dijalankan dan tester menerima
-   unduhan (bagian 6);
+1. ~~distribusi App Distribution dijalankan dan tester menerima unduhan~~
+   ✅ **terpenuhi** — release `1.0.0 (3)` dipasang lewat Chrome, hash cocok
+   (`docs/evidence/install-from-appdistribution.md`);
 2. dashboard menampilkan kedua event dan kedua jenis laporan (bagian 7);
 3. tidak ada crash baru pada alur utama setelah build dibagikan.
 
-Alasannya bukan angka crash-free (belum ada datanya), melainkan **belum ada
-bukti bahwa pipa sampai ke server**. Menambah tester sebelum itu berarti
-mengumpulkan laporan yang tidak bisa dibaca.
+Syarat 1 sudah gugur dari daftar. Yang menahan sekarang hanya syarat 2: **belum
+ada bukti bahwa data sampai ke server**, karena dashboard belum dibuka. Tanpa
+itu, menambah tester berarti mengumpulkan laporan yang tidak bisa dibaca.
+
+Syarat 3 belum bisa dinilai karena build baru dipasang pada satu perangkat dan
+belum ada pemakaian nyata di luar sesi uji.
 
 ---
 
 ## 9. Langkah berikutnya
 
-1. `firebase login`, lalu jalankan `tool/distribute.ps1` dengan email tester.
+1. ~~`firebase login`, lalu jalankan `tool/distribute.ps1`~~ ✅ **selesai**
+   3 Des 2026 00:24, release `07k5dn71r7910`.
 2. Buka dashboard, cocokkan dengan tabel di bagian 7, simpan screenshot ke
    `docs/evidence/screenshots/`.
-3. Reset properti debug di perangkat agar tidak meninggalkan konfigurasi uji:
-   `adb shell setprop debug.firebase.analytics.app ""`
-4. Pasang APK beta (tanpa alat uji) di perangkat, jalankan smoke test singkat
-   untuk memastikan build yang dibagikan bukan build uji.
-5. Hapus build uji dari perangkat.
+3. ~~Pasang APK beta di perangkat~~ ✅ **selesai** lewat tautan App Distribution
+   (`installerPackageName=com.android.chrome`), smoke test lulus, long-press
+   judul tidak membuka menu uji.
+4. ~~Simpan dua screenshot tester~~ ✅ **selesai**:
+   `15-halaman-rilis-appdistribution.png` dan `16-unduhan-apk-berhasil.png`.
+5. Ganti `android:label` menjadi "Campus Notify" (aman, tanpa menyentuh
+   Firebase) dan pertimbangkan `applicationId` baru saat mendaftarkan app
+   Firebase berikutnya.
 6. Perbaiki utang KGP: naikkan `firebase_*` ke versi yang mendukung
    Built-in Kotlin sebelum Flutter berikutnya.
 7. Ganti signing debug dengan keystore rilis lewat secret CI (risiko #1
