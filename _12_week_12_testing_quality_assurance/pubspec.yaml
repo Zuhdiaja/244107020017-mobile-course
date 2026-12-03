@@ -18,7 +18,9 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # of the product and file versions while build-number is used as the build suffix.
 # Minggu 13: build number dinaikkan (bukan versi aplikasi) karena tidak ada
 # perubahan perilaku; artefak CI harus bisa dibedakan dari snapshot Minggu 12.
-version: 1.0.0+2
+# Minggu 14: +3 = kandidat beta pertama yang membawa Crashlytics + Analytics.
+# Nomor build tidak pernah diulang karena Google Play menolak versionCode bekas.
+version: 1.0.0+3
 
 environment:
   sdk: ^3.13.4
@@ -43,6 +45,8 @@ dependencies:
   firebase_core: ^4.15.0
   firebase_messaging: ^16.7.0
   flutter_local_notifications: ^22.3.1
+  firebase_crashlytics: ^5.4.1
+  firebase_analytics: ^12.6.1
 
 dev_dependencies:
   flutter_test:

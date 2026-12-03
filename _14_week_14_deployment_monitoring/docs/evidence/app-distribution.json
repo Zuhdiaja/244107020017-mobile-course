@@ -1,0 +1,12 @@
+﻿{
+    "distributedAt":  "2026-12-03T00:24:50+07:00",
+    "commit":  "4bef28bd2bd0527f23d70945d95040d0d78c0ea0",
+    "apkSha256":  "032669f7bff54433f59a025d62f06da2f6ad4871011f9e3ee575c78e13828838",
+    "apkSizeMB":  51.75,
+    "testers":  "yudazuhdi21@gmail.com",
+    "appId":  "1:205882060870:android:dd61b395a60ec2f6445a47",
+    "project":  "campus-notify-zuhdi",
+    "releaseNotes":  "Beta 1.0.0+3 - Crashlytics + Analytics, belum ada perubahan perilaku.",
+    "consoleOutput":  "(node:20672) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n\u001b[36m\u001b[1mi \u001b[22m\u001b[39m uploading binary...\r\n\u001b[32m\u001b[1m+ \u001b[22m\u001b[39m uploaded new release 1.0.0 (3) successfully!\r\n\u001b[32m\u001b[1m+ \u001b[22m\u001b[39m View this release in the Firebase console: https://console.firebase.google.com/project/campus-notify-zuhdi/appdistribution/app/android:com.example.u_06_week_6_authentication_security_fcm/releases/07k5dn71r7910?utm_source=firebase-tools\r\n\u001b[32m\u001b[1m+ \u001b[22m\u001b[39m Share this release with testers who have access: https://appdistribution.firebase.google.com/testerapps/1:205882060870:android:dd61b395a60ec2f6445a47/releases/07k5dn71r7910?utm_source=firebase-tools\r\n\u001b[32m\u001b[1m+ \u001b[22m\u001b[39m Download the release binary (link expires in 1 hour): https://firebaseappdistribution.googleapis.com/app-binary-downloads/projects/205882060870/apps/1:205882060870:android:dd61b395a60ec2f6445a47/releases/07k5dn71r7910/binaries/032669f7bff54433f59a025d62f06da2f6ad4871011f9e3ee575c78e13828838/app.apk?utm_source=firebase-tools\u0026token=\u003cTOKEN_DIHAPUS\u003e\r\n\u001b[36m\u001b[1mi \u001b[22m\u001b[39m updating release notes...\r\n\u001b[32m\u001b[1m+ \u001b[22m\u001b[39m added release notes successfully\r\n\u001b[36m\u001b[1mi \u001b[22m\u001b[39m distributing to testers/groups...\r\n\u001b[32m\u001b[1m+ \u001b[22m\u001b[39m distributed to testers/groups successfully",
+    "releaseId":  "07k5dn71r7910"
+}

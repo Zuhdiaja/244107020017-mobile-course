@@ -1,11 +1,13 @@
 import 'package:dio/dio.dart';
 import 'package:firebase_core/firebase_core.dart';
+import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'app.dart';
 import 'core/format.dart';
+import 'core/telemetry.dart';
 import 'features/auth/data/datasources/api_errors.dart';
 import 'features/auth/presentation/providers/auth_providers.dart';
 import 'features/notifications/data/push_service.dart';
@@ -15,7 +17,15 @@ import 'features/notifications/data/push_service.dart';
 ///
 /// Minggu 12: router dibangun lewat [createRouter] di `app.dart` supaya
 /// integration test bisa memakai container sendiri tanpa Firebase.
-final container = ProviderContainer();
+///
+/// Minggu 14: telemetri nyata hanya dipasang di platform mobile. Di web
+/// (dan di test) provider tetap [NoopTelemetry], jadi tidak ada layar yang
+/// gagal hanya karena Firebase belum siap.
+final container = ProviderContainer(
+  overrides: [
+    if (!kIsWeb) telemetryProvider.overrideWithValue(const FirebaseTelemetry()),
+  ],
+);
 
 final _appRouter = createRouter(container);
 
@@ -28,6 +38,16 @@ void main() async {
   if (!kIsWeb) {
     // Wajib sebelum runApp: inisialisasi Firebase
     await Firebase.initializeApp();
+
+    // Minggu 14: seluruh error framework (termasuk `throw` di callback
+    // tombol) dan error async yang tidak tertangkap dilempar ke Crashlytics.
+    // Dipasang SETELAH initializeApp: memanggil Crashlytics sebelum
+    // Firebase siap akan gagal senyap.
+    FlutterError.onError = FirebaseCrashlytics.instance.recordFlutterFatalError;
+    PlatformDispatcher.instance.onError = (error, stack) {
+      FirebaseCrashlytics.instance.recordError(error, stack, fatal: true);
+      return true;
+    };
 
     // Praktikum 3: handler background (top-level, isolate terpisah).
     registerBackgroundHandler();

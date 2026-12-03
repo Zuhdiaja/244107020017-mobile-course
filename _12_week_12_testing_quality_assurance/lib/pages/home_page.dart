@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../core/format.dart';
+import '../../core/telemetry_test_tools.dart';
 import '../features/auth/presentation/providers/auth_providers.dart';
 import '../features/notifications/presentation/providers/notifications_providers.dart';
 import '../routes.dart';
@@ -46,7 +47,17 @@ class HomePage extends ConsumerWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Beranda'),
+        // Minggu 14: long-press judul membuka alat uji telemetri. Gesture ini
+        // hanya ada pada build ber-`--dart-define=TELEMETRY_TEST_TOOLS=true`;
+        // di build beta/release `kTelemetryTestTools` bernilai false dan
+        // cabang ini dibuang compiler.
+        title: kTelemetryTestTools
+            ? GestureDetector(
+                key: const Key('telemetry-test-tools'),
+                onLongPress: () => _showTelemetryTestTools(context),
+                child: const Text('Beranda'),
+              )
+            : const Text('Beranda'),
         centerTitle: true,
         actions: [
           IconButton(
@@ -92,6 +103,78 @@ class HomePage extends ConsumerWidget {
       ),
     );
   }
+}
+
+/// Aksi yang bisa dipilih dari menu uji telemetri.
+enum _TelemetryTestAction { event, nonFatal, fatal }
+
+/// Menu uji telemetri Minggu 14 — hanya ada pada build ber-flag
+/// `--dart-define=TELEMETRY_TEST_TOOLS=true`.
+///
+/// Tujuannya membuktikan pipa Analytics/Crashlytics hidup sebelum build
+/// beta dibagikan. Tidak ada satu pun data pengguna yang dikirim: event
+/// memakai `rating` tetap, error memakai pesan tetap.
+Future<void> _showTelemetryTestTools(BuildContext context) async {
+  final action = await showModalBottomSheet<_TelemetryTestAction>(
+    context: context,
+    showDragHandle: true,
+    builder: (sheetContext) => SafeArea(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const Padding(
+            padding: EdgeInsets.fromLTRB(16, 0, 16, 8),
+            child: Text('Alat uji telemetri (build uji)'),
+          ),
+          ListTile(
+            leading: const Icon(Icons.insights_outlined),
+            title: const Text('Kirim event beta_feedback_sent'),
+            onTap: () =>
+                Navigator.pop(sheetContext, _TelemetryTestAction.event),
+          ),
+          ListTile(
+            leading: const Icon(Icons.bug_report_outlined),
+            title: const Text('Kirim error non-fatal'),
+            onTap: () =>
+                Navigator.pop(sheetContext, _TelemetryTestAction.nonFatal),
+          ),
+          ListTile(
+            leading: const Icon(Icons.dangerous_outlined),
+            title: const Text('Uji crash fatal (app tertutup)'),
+            subtitle: const Text(
+              'Buka ulang app setelah ini agar laporan terkirim',
+            ),
+            onTap: () =>
+                Navigator.pop(sheetContext, _TelemetryTestAction.fatal),
+          ),
+        ],
+      ),
+    ),
+  );
+
+  if (action == null) return;
+  logTestStep('aksi=${action.name}');
+
+  switch (action) {
+    case _TelemetryTestAction.event:
+      await logBetaFeedbackTestEvent();
+      if (context.mounted) {
+        _toast(context, 'Event dikirim. Cek Analytics DebugView.');
+      }
+    case _TelemetryTestAction.nonFatal:
+      await sendNonFatalTestError();
+      if (context.mounted) {
+        _toast(context, 'Error non-fatal dikirim. Cek Crashlytics.');
+      }
+    case _TelemetryTestAction.fatal:
+      // Tanpa toast: proses ini akan mati. Laporan terkirim saat app dibuka
+      // ulang, karena Android mengirim crash report pada start berikutnya.
+      await forceFatalTestCrash();
+  }
+}
+
+void _toast(BuildContext context, String message) {
+  ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(message)));
 }
 
 /// Kartu sambutan; isinya hanya berubah saat status login berganti.
