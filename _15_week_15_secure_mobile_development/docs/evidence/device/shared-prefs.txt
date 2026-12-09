@@ -1,0 +1,121 @@
+﻿# Bukti isi shared_prefs build debug
+# diambil : 2026-12-10 01:25:31
+# paket   : com.example.u_06_week_6_authentication_security_fcm
+# perintah: adb shell run-as com.example.u_06_week_6_authentication_security_fcm ...
+# catatan : token FCM dan kunci API disamarkan sebelum disimpan
+
+## ls -la shared_prefs
+total 54
+drwxrwx--x 2 u0_a405 u0_a405 3488 2026-12-10 01:25 .
+drwx------ 9 u0_a405 u0_a405 3488 2026-10-14 02:35 ..
+-rw-rw---- 1 u0_a405 u0_a405  536 2026-10-07 23:15 FlutterSecureKeyStorage.xml
+-rw-rw---- 1 u0_a405 u0_a405  435 2026-12-02 23:04 FlutterSecureStorage.xml
+-rw-rw---- 1 u0_a405 u0_a405  240 2026-10-07 23:15 FlutterSecureStorageConfiguration:FlutterSecureStorage.xml
+-rw-rw---- 1 u0_a405 u0_a405  435 2026-12-10 01:25 com.google.android.gms.appid.xml
+-rw-rw---- 1 u0_a405 u0_a405  792 2026-12-10 01:25 com.google.android.gms.measurement.prefs.xml
+-rw-rw---- 1 u0_a405 u0_a405  409 2026-12-10 01:09 com.google.firebase.crashlytics.xml
+-rw-rw---- 1 u0_a405 u0_a405  189 2026-12-02 23:01 com.google.firebase.messaging.xml
+-rw-rw---- 1 u0_a405 u0_a405  205 2026-12-02 23:01 io.flutter.firebase.messaging.callback.xml
+-rw-rw---- 1 u0_a405 u0_a405  140 2026-10-07 23:15 io.flutter.plugins.firebase.messaging.permissions.xml
+-rw-rw---- 1 u0_a405 u0_a405 7667 2026-10-08 02:24 io.flutter.plugins.firebase.messaging.xml
+-rw-rw---- 1 u0_a405 u0_a405  130 2026-10-07 23:15 notification_plugin_cache.xml
+
+## cat shared_prefs/FlutterSecureKeyStorage.xml
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="AESVGhpcyBpcyB0aGUga2V5IGZvciBhIHNlY3VyZSBzdG9yYWdlIEFFUyBLZXkK">tVL5Tq/i9TWsx09b3p/iAbiKPoPWnL+xsl09Hz0VYNRYlAcvvHOWVdbgmdjmNn07ZEYGulAv+RW9&#10;K4vhdTW/ppX+mVKFa4pNxFn1VGkN6HU8PlTJhqoIWR5k9Z3AY6Zt/RRsrikeC6vrvlYxhBUJmIol&#10;RR/4n7im8d6k0NRzED13g4fjr2HpaeI/Qyj8GQuNpGycwqd29Ad7Ct9yxO2HFphlGbkU3u84oQFA&#10;+CtajzQ2GfQ3ecMAPBN9jRSEbcsYMKRPWK6Jzr6JyyyqamuzrheVltPj7YnJMxXNmNF8ZjYIrBtS&#10;lRKRmGjTNDQgZDwREQLXjrexUUOWsAxjZx4P6g==&#10;    </string>
+</map>
+
+## cat shared_prefs/FlutterSecureStorage.xml
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="VGhpcyBpcyB0aGUgcHJlZml4IGZvciBhIHNlY3VyZSBzdG9yYWdlCg_refresh_token">K3kOZ7mDgiC61IOqk/UcsYTEnqjuBvTyHu4bxviiVnQAvoTHK+15+Oe2kjZtaneMUCAvtX2DrJNN&#10;    </string>
+    <string name="VGhpcyBpcyB0aGUgcHJlZml4IGZvciBhIHNlY3VyZSBzdG9yYWdlCg_access_token">ru4AE3evWpd+yTf8hKmlBG2u3wUWAy90D81X/tey6sWSt8gBWPqKTxL9fbpH2EJIJI2+cGA7GwM=&#10;    </string>
+</map>
+
+## cat shared_prefs/FlutterSecureStorageConfiguration:FlutterSecureStorage.xml
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="FlutterSecureSAlgorithmStorage">AES_GCM_NoPadding</string>
+    <string name="FlutterSecureSAlgorithmKey">RSA_ECB_OAEPwithSHA_256andMGF1Padding</string>
+</map>
+
+## cat shared_prefs/com.google.android.gms.appid.xml
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="topic_operation_queue"></string>
+    <string name="|T|205882060870|*">{&quot;token&quot;:&quot;f7ucvfOkReiFCM-TOKEN-<disamarkan>&quot;,&quot;appVersion&quot;:&quot;4&quot;,&quot;timestamp&quot;:1796838056887}</string>
+</map>
+
+## cat shared_prefs/com.google.android.gms.measurement.prefs.xml
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="first_open_time" value="1796227313396" />
+    <string name="gmp_app_id">1:205882060870:android:dd61b395a60ec2f6445a47</string>
+    <string name="previous_os_version">14</string>
+    <string name="app_instance_id">dfe0f420ea188eed19d2678af86da9d2</string>
+    <boolean name="has_been_opened" value="true" />
+    <long name="session_id" value="1796838051" />
+    <long name="health_monitor:start" value="1796838051639" />
+    <boolean name="allow_remote_dynamite" value="true" />
+    <boolean name="use_service" value="true" />
+    <long name="last_pause_time" value="1796840723761" />
+    <boolean name="start_new_session" value="false" />
+    <boolean name="deferred_analytics_collection" value="false" />
+</map>
+
+## cat shared_prefs/com.google.firebase.crashlytics.xml
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="firebase.installation.id">f7ucvfOkReiJrIqM9UPMi5</string>
+    <string name="existing_instance_identifier">f7d98f2bf0269d1a6b6bd4f9ee372bf2364a5582</string>
+    <string name="crashlytics.installation.id">8d2a153997d0472eb7e06dea585daee1</string>
+    <boolean name="firebase_crashlytics_collection_enabled" value="true" />
+</map>
+
+## cat shared_prefs/com.google.firebase.messaging.xml
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="proxy_notification_initialized" value="true" />
+    <boolean name="proxy_retention" value="true" />
+</map>
+
+## cat shared_prefs/io.flutter.firebase.messaging.callback.xml
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="callback_handle" value="-5087801457166972212" />
+    <long name="user_callback_handle" value="-1865120392013388353" />
+</map>
+
+## cat shared_prefs/io.flutter.plugins.firebase.messaging.permissions.xml
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="notification_permission_requested" value="true" />
+</map>
+
+## cat shared_prefs/io.flutter.plugins.firebase.messaging.xml
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="0:1791393905728396%2798e6422798e642">{&quot;notification&quot;:{&quot;android&quot;:{&quot;tag&quot;:&quot;campaign_collapse_key_8410339063956100787&quot;},&quot;title&quot;:&quot;Jadwal kuliah berubah&quot;,&quot;body&quot;:&quot;Kelas Mobile pindah ke Ruang A2 jam 13.00&quot;},&quot;data&quot;:{},&quot;collapseKey&quot;:&quot;com.example.u_06_week_6_authentication_security_fcm&quot;,&quot;messageId&quot;:&quot;0:1791393905728396%2798e6422798e642&quot;,&quot;sentTime&quot;:1791393905723,&quot;from&quot;:&quot;205882060870&quot;,&quot;ttl&quot;:2419200}</string>
+    <string name="0:1791394316300306%2798e6422798e642">{&quot;notification&quot;:{&quot;android&quot;:{&quot;tag&quot;:&quot;campaign_collapse_key_2372466861482260522&quot;},&quot;title&quot;:&quot;Jadwal kuliah berubah foreground&quot;,&quot;body&quot;:&quot;Kelas Mobile pindah ke Ruang A2 jam 13.00&quot;},&quot;data&quot;:{},&quot;collapseKey&quot;:&quot;com.example.u_06_week_6_authentication_security_fcm&quot;,&quot;messageId&quot;:&quot;0:1791394316300306%2798e6422798e642&quot;,&quot;sentTime&quot;:1791394316277,&quot;from&quot;:&quot;205882060870&quot;,&quot;ttl&quot;:2419200}</string>
+    <string name="0:1791400683697757%2798e6422798e642">{&quot;notification&quot;:{&quot;android&quot;:{},&quot;title&quot;:&quot;Jadwal kuliah berubah&quot;,&quot;body&quot;:&quot;Kelas Mobile pindah ke Ruang A2 jam 13.00&quot;},&quot;data&quot;:{&quot;route&quot;:&quot;\/pengumuman\/3&quot;,&quot;id&quot;:&quot;3&quot;},&quot;collapseKey&quot;:&quot;com.example.u_06_week_6_authentication_security_fcm&quot;,&quot;messageId&quot;:&quot;0:1791400683697757%2798e6422798e642&quot;,&quot;sentTime&quot;:1791400683692,&quot;from&quot;:&quot;205882060870&quot;,&quot;ttl&quot;:2419200}</string>
+    <string name="0:1791397722932274%2798e6422798e642">{&quot;notification&quot;:{&quot;android&quot;:{},&quot;title&quot;:&quot;Jadwal kuliah berubah&quot;,&quot;body&quot;:&quot;Kelas Mobile pindah ke Ruang A2 jam 13.00&quot;},&quot;data&quot;:{&quot;route&quot;:&quot;\/pengumuman\/3&quot;,&quot;id&quot;:&quot;3&quot;},&quot;collapseKey&quot;:&quot;com.example.u_06_week_6_authentication_security_fcm&quot;,&quot;messageId&quot;:&quot;0:1791397722932274%2798e6422798e642&quot;,&quot;sentTime&quot;:1791397722923,&quot;from&quot;:&quot;205882060870&quot;,&quot;ttl&quot;:2419200}</string>
+    <string name="0:1791400295102636%2798e6422798e642">{&quot;notification&quot;:{&quot;android&quot;:{},&quot;title&quot;:&quot;Jadwal kuliah berubah&quot;,&quot;body&quot;:&quot;Kelas Mobile pindah ke Ruang A2 jam 13.00&quot;},&quot;data&quot;:{&quot;route&quot;:&quot;\/pengumuman\/3&quot;,&quot;id&quot;:&quot;3&quot;},&quot;collapseKey&quot;:&quot;com.example.u_06_week_6_authentication_security_fcm&quot;,&quot;messageId&quot;:&quot;0:1791400295102636%2798e6422798e642&quot;,&quot;sentTime&quot;:1791400295095,&quot;from&quot;:&quot;205882060870&quot;,&quot;ttl&quot;:2419200}</string>
+    <string name="0:1791394555262631%2798e6422798e642">{&quot;notification&quot;:{&quot;android&quot;:{&quot;tag&quot;:&quot;campaign_collapse_key_8784089605257095706&quot;},&quot;title&quot;:&quot;Jadwal kuliah berubah foreground&quot;,&quot;body&quot;:&quot;Kelas Mobile pindah ke Ruang A2 jam 13.00&quot;},&quot;data&quot;:{},&quot;collapseKey&quot;:&quot;com.example.u_06_week_6_authentication_security_fcm&quot;,&quot;messageId&quot;:&quot;0:1791394555262631%2798e6422798e642&quot;,&quot;sentTime&quot;:1791394555237,&quot;from&quot;:&quot;205882060870&quot;,&quot;ttl&quot;:2419200}</string>
+    <string name="0:1791398126422820%2798e6422798e642">{&quot;notification&quot;:{&quot;android&quot;:{},&quot;title&quot;:&quot;Jadwal kuliah berubah&quot;,&quot;body&quot;:&quot;Kelas Mobile pindah ke Ruang A2 jam 13.00&quot;},&quot;data&quot;:{&quot;route&quot;:&quot;\/pengumuman\/3&quot;,&quot;id&quot;:&quot;3&quot;},&quot;collapseKey&quot;:&quot;com.example.u_06_week_6_authentication_security_fcm&quot;,&quot;messageId&quot;:&quot;0:1791398126422820%2798e6422798e642&quot;,&quot;sentTime&quot;:1791398126417,&quot;from&quot;:&quot;205882060870&quot;,&quot;ttl&quot;:2419200}</string>
+    <string name="0:1791398253438521%2798e6422798e642">{&quot;notification&quot;:{&quot;android&quot;:{},&quot;title&quot;:&quot;Jadwal kuliah berubah&quot;,&quot;body&quot;:&quot;Kelas Mobile pindah ke Ruang A2 jam 13.00&quot;},&quot;data&quot;:{&quot;route&quot;:&quot;\/pengumuman\/3&quot;,&quot;id&quot;:&quot;3&quot;},&quot;collapseKey&quot;:&quot;com.example.u_06_week_6_authentication_security_fcm&quot;,&quot;messageId&quot;:&quot;0:1791398253438521%2798e6422798e642&quot;,&quot;sentTime&quot;:1791398253431,&quot;from&quot;:&quot;205882060870&quot;,&quot;ttl&quot;:2419200}</string>
+    <string name="0:1791400784251980%2798e6422798e642">{&quot;notification&quot;:{&quot;android&quot;:{},&quot;title&quot;:&quot;Jadwal kuliah berubah&quot;,&quot;body&quot;:&quot;Kelas Mobile pindah ke Ruang A2 jam 13.00&quot;},&quot;data&quot;:{&quot;route&quot;:&quot;\/pengumuman\/3&quot;,&quot;id&quot;:&quot;3&quot;},&quot;collapseKey&quot;:&quot;com.example.u_06_week_6_authentication_security_fcm&quot;,&quot;messageId&quot;:&quot;0:1791400784251980%2798e6422798e642&quot;,&quot;sentTime&quot;:1791400784247,&quot;from&quot;:&quot;205882060870&quot;,&quot;ttl&quot;:2419200}</string>
+    <string name="notification_ids">0:1791393905728396%2798e6422798e642,0:1791394316300306%2798e6422798e642,0:1791394555262631%2798e6422798e642,0:1791394715632028%2798e6422798e642,0:1791397722932274%2798e6422798e642,0:1791398126422820%2798e6422798e642,0:1791398253438521%2798e6422798e642,0:1791398556445050%2798e6422798e642,0:1791398816867153%2798e6422798e642,0:1791400295102636%2798e6422798e642,0:1791400683697757%2798e6422798e642,0:1791400784251980%2798e6422798e642,</string>
+    <string name="0:1791394715632028%2798e6422798e642">{&quot;notification&quot;:{&quot;android&quot;:{&quot;tag&quot;:&quot;campaign_collapse_key_3533144347575042590&quot;},&quot;title&quot;:&quot;Jadwal kuliah berubah foreground&quot;,&quot;body&quot;:&quot;Kelas Mobile pindah ke Ruang A2 jam 13.00\n&quot;},&quot;data&quot;:{},&quot;collapseKey&quot;:&quot;com.example.u_06_week_6_authentication_security_fcm&quot;,&quot;messageId&quot;:&quot;0:1791394715632028%2798e6422798e642&quot;,&quot;sentTime&quot;:1791394715624,&quot;from&quot;:&quot;205882060870&quot;,&quot;ttl&quot;:2419200}</string>
+    <string name="0:1791398816867153%2798e6422798e642">{&quot;notification&quot;:{&quot;android&quot;:{},&quot;title&quot;:&quot;Jadwal kuliah berubah&quot;,&quot;body&quot;:&quot;Kelas Mobile pindah ke Ruang A2 jam 13.00&quot;},&quot;data&quot;:{&quot;route&quot;:&quot;\/pengumuman\/3&quot;,&quot;id&quot;:&quot;3&quot;},&quot;collapseKey&quot;:&quot;com.example.u_06_week_6_authentication_security_fcm&quot;,&quot;messageId&quot;:&quot;0:1791398816867153%2798e6422798e642&quot;,&quot;sentTime&quot;:1791398816861,&quot;from&quot;:&quot;205882060870&quot;,&quot;ttl&quot;:2419200}</string>
+    <string name="0:1791398556445050%2798e6422798e642">{&quot;notification&quot;:{&quot;android&quot;:{},&quot;title&quot;:&quot;Jadwal kuliah berubah&quot;,&quot;body&quot;:&quot;Kelas Mobile pindah ke Ruang A2 jam 13.00&quot;},&quot;data&quot;:{&quot;route&quot;:&quot;\/pengumuman\/3&quot;,&quot;id&quot;:&quot;3&quot;},&quot;collapseKey&quot;:&quot;com.example.u_06_week_6_authentication_security_fcm&quot;,&quot;messageId&quot;:&quot;0:1791398556445050%2798e6422798e642&quot;,&quot;sentTime&quot;:1791398556438,&quot;from&quot;:&quot;205882060870&quot;,&quot;ttl&quot;:2419200}</string>
+</map>
+
+## cat shared_prefs/notification_plugin_cache.xml
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="defaultIcon">@mipmap/ic_launcher</string>
+</map>
+
+## kesimpulan otomatis
+Tidak ditemukan token/API key dalam bentuk teks biasa pada shared_prefs.

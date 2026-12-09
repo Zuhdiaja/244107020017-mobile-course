@@ -1,0 +1,50 @@
+﻿{
+    "generatedAt":  "2026-12-10T01:30:31+07:00",
+    "commit":  "1dfa4ed4fc76d28530d191d1fb091f2de7d8b176",
+    "branch":  "feat/week14-deployment",
+    "steps":  [
+                  {
+                      "label":  "dart format",
+                      "exit":  0,
+                      "seconds":  3
+                  },
+                  {
+                      "label":  "flutter analyze --fatal-infos",
+                      "exit":  0,
+                      "seconds":  20
+                  },
+                  {
+                      "label":  "flutter test",
+                      "exit":  0,
+                      "seconds":  29
+                  }
+              ],
+    "secretHits":  [
+
+                   ],
+    "hardHits":  0,
+    "manifestChecks":  [
+                           {
+                               "attribute":  "android:allowBackup=\"false\"",
+                               "purpose":  "backup dimatikan",
+                               "present":  true
+                           },
+                           {
+                               "attribute":  "android:usesCleartextTraffic=\"false\"",
+                               "purpose":  "cleartext ditolak",
+                               "present":  true
+                           },
+                           {
+                               "attribute":  "android:networkSecurityConfig=",
+                               "purpose":  "network security config dipasang",
+                               "present":  true
+                           },
+                           {
+                               "attribute":  "android:label=\"Campus Notify\"",
+                               "purpose":  "label produk",
+                               "present":  true
+                           }
+                       ],
+    "networkConfigOk":  true,
+    "result":  "PASS"
+}

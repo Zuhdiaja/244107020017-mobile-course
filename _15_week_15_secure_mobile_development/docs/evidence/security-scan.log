@@ -1,0 +1,182 @@
+﻿==> dart format
+Formatted 64 files (0 changed) in 0.49 seconds.
+==> flutter analyze --fatal-infos
+Analyzing _12_week_12_testing_quality_assurance...              
+No issues found! (ran in 13.3s)
+==> flutter test
+00:00 +0: loading D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart
+00:00 +0: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:00 +1: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:00 +2: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:00 +3: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:00 +4: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:00 +5: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:00 +6: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:00 +7: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:01 +8: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:01 +9: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:01 +10: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:01 +11: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:01 +12: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:01 +13: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:01 +14: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:02 +15: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:02 +16: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:02 +17: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:02 +18: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:02 +19: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:02 +20: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:02 +21: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:02 +22: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:02 +23: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:02 +24: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:02 +25: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: query kosong menampilkan seluruh pengumuman
+00:03 +26: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:03 +27: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:03 +28: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:03 +29: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:03 +30: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:03 +31: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:03 +32: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:03 +33: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +34: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +35: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +36: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +37: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +38: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +39: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +40: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +41: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +42: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +43: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +44: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +45: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +46: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +47: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +48: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:04 +49: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:05 +50: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:05 +51: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:05 +52: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:05 +53: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:05 +54: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:05 +55: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:05 +56: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:05 +57: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/api_key_page_test.dart: ApiKeyPage â€” validasi input key kosong ditolak dengan pesan, tanpa menyimpan
+00:06 +58: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/assistant_page_test.dart: belum ada percakapan menampilkan empty state + saran
+00:06 +59: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/assistant_page_test.dart: belum ada percakapan menampilkan empty state + saran
+00:06 +60: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +61: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +62: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +63: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +64: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +65: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +66: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +67: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +68: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +69: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +70: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +71: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +72: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +73: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +74: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +75: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +76: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:07 +77: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/announcements_page_test.dart: kegagalan sumber data menampilkan pesan gagal memuat
+00:08 +78: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:08 +79: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:08 +80: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:08 +81: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:08 +82: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:08 +83: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:09 +84: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:09 +85: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:09 +86: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:09 +87: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:09 +88: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:09 +89: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:09 +90: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:09 +91: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:09 +92: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:09 +93: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:09 +94: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:09 +95: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” tampilan sesi aktif menampilkan "Login berhasil" dan dua kartu fitur
+00:09 +96: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/login_page_test.dart: LoginPage â€” validator form email kosong menampilkan "Email wajib diisi"
+00:09 +97: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/login_page_test.dart: LoginPage â€” validator form email kosong menampilkan "Email wajib diisi"
+00:09 +98: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/login_page_test.dart: LoginPage â€” validator form email kosong menampilkan "Email wajib diisi"
+00:10 +99: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/login_page_test.dart: LoginPage â€” validator form email kosong menampilkan "Email wajib diisi"
+00:10 +100: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/login_page_test.dart: LoginPage â€” validator form email kosong menampilkan "Email wajib diisi"
+00:10 +101: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/login_page_test.dart: LoginPage â€” validator form email kosong menampilkan "Email wajib diisi"
+00:10 +102: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:10 +103: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:10 +104: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +105: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +106: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +107: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +108: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +109: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +110: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +111: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +112: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +113: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +114: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +115: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +116: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +117: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +118: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +119: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +120: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +121: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +122: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +123: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +124: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +125: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +126: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +127: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +128: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +129: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +130: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +131: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +132: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +133: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +134: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +135: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +136: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +137: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +138: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +139: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/home_page_test.dart: HomePage â€” logout logout memanggil repository dan kembali ke halaman login
+00:11 +140: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:11 +141: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:11 +142: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:11 +143: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:11 +144: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:11 +145: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:11 +146: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:11 +147: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:11 +148: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:11 +149: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:11 +150: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:11 +151: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:12 +152: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:12 +153: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:12 +154: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:12 +155: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:12 +156: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:12 +157: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:12 +158: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:12 +159: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/search_debounce_test.dart: widget field pencarian tampil dan terhubung provider
+00:12 +160: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/login_page_test.dart: LoginPage â€” alur submit email dengan domain tanpa titik ditolak sebelum submit
+00:13 +161: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/login_page_test.dart: LoginPage â€” alur submit login gagal dari repository menampilkan pesan dan tetap di halaman login
+00:13 +162: D:/Semester5/244107020017-mobile-course/_12_week_12_testing_quality_assurance/test/login_page_test.dart: LoginPage â€” alur submit selama menunggu respons tombol disabled + spinner tampil
+00:13 +163: All tests passed!
+==> pindai nilai sensitif di lib/ dan android/
+Tidak ada temuan.
+==> periksa atribut hardening di AndroidManifest.xml
+  OK   android:allowBackup="false"
+  OK   android:usesCleartextTraffic="false"
+  OK   android:networkSecurityConfig=
+  OK   android:label="Campus Notify"
+
+HASIL: PASS
+Ringkasan: D:\Semester5\244107020017-mobile-course\_15_week_15_secure_mobile_development\tool\..\docs\evidence\security-scan.json
+Log      : D:\Semester5\244107020017-mobile-course\_15_week_15_secure_mobile_development\tool\..\docs\evidence\security-scan.log

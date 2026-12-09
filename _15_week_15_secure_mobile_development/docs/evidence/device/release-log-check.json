@@ -1,0 +1,10 @@
+﻿{
+    "generatedAt":  "2026-12-10T01:27:11+07:00",
+    "package":  "com.example.u_06_week_6_authentication_security_fcm",
+    "apkSha256":  "14876a6e98c175c7b18debfe9ebc49b9b4e86e0876ff849a36993cb154e95371",
+    "appLinesCampusNotify":  0,
+    "leakLines":  0,
+    "flutterLogLines":  2,
+    "runAsRejected":  true,
+    "result":  "PASS"
+}
