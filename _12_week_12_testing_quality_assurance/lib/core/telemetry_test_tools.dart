@@ -1,6 +1,7 @@
 import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
-import 'package:flutter/foundation.dart';
+
+import 'app_log.dart';
 
 /// Sakelar compile-time untuk alat uji telemetri Minggu 14.
 ///
@@ -46,6 +47,4 @@ Future<void> forceFatalTestCrash() async {
 }
 
 /// Mencetak penanda ke log agar urutan uji bisa dicocokkan dengan logcat.
-void logTestStep(String step) {
-  debugPrint('[TELEMETRY-TEST] $step');
-}
+void logTestStep(String step) => AppLog.debug('[TELEMETRY-TEST] $step');

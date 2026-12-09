@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Konfigurasi keamanan jaringan — Minggu 15 (SEC-002).
+
+  Aturan yang berlaku:
+  1. Seluruh trafik wajib TLS. Permintaan HTTP biasa ditolak oleh platform,
+     bukan hanya "diperingatkan", sehingga token sesi dan API key tidak
+     pernah melintas dalam bentuk terbaca.
+  2. Hanya CA sistem yang dipercaya. Tidak ada `debug-overrides` dan tidak
+     ada sertifikat yang ditambahkan manual, sehingga CA yang dipasang
+     pengguna (atau oleh alat intersepsi) tidak otomatis dipercaya pada
+     build rilis.
+
+  Yang SENGAJA belum dilakukan: certificate pinning untuk
+  `generativelanguage.googleapis.com` dan backend kampus. Pinning atas
+  domain pihak ketiga yang sertifikatnya dirotasi Google tanpa memberi tahu
+  kita akan membuat aplikasi mati total saat rotasi — risiko yang lebih
+  besar daripada manfaatnya. Pinning baru masuk akal ketika backend sendiri
+  sudah ada dan masa berlaku sertifikatnya kita kendalikan; rencananya
+  dicatat di docs/risk-register.md.
+
+  Catatan: `usesCleartextTraffic="false"` di AndroidManifest.xml dan
+  `cleartextTrafficPermitted="false"` di sini saling menguatkan. Yang
+  pertama menjaga perilaku default, yang kedua yang benar-benar mengikat
+  pada API 24+.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

@@ -18,9 +18,18 @@ abstract class GeminiApiClient {
 
 /// Implementasi `GeminiApiClient` memakai Dio.
 ///
-/// Endpoint: `POST {base}/models/{model}:generateContent?key=...`
-/// (Google Generative Language API). API key dikirim sebagai query param —
-/// nilainya datang dari [ApiKeyStore], tidak pernah di-hardcode.
+/// Endpoint: `POST {base}/models/{model}:generateContent`
+/// (Google Generative Language API). API key dikirim lewat header
+/// `x-goog-api-key` — nilainya datang dari `ApiKeyStore`, tidak pernah
+/// di-hardcode.
+///
+/// **Minggu 15 (SEC-001):** sebelumnya kunci dikirim sebagai query param
+/// `?key=...`. Query string adalah bagian dari URL, dan URL adalah hal yang
+/// paling mudah bocor: ia ikut tercetak pada `DioException.toString()`,
+/// tersimpan di cache/proxy perantara, dan tampil di log apa pun yang
+/// mencatat alamat permintaan. Header tidak ikut pada semua jalur itu.
+/// Google mendukung kedua bentuk, jadi perpindahan ini tidak mengubah
+/// perilaku API — hanya mengurangi permukaan kebocoran.
 ///
 /// Timeout sengaja diset (mitigasi risiko "API error/down" di codelab):
 /// permintaan yang menggantung lebih baik gagal cepat lalu menampilkan
@@ -58,7 +67,7 @@ class GeminiApiClientDio implements GeminiApiClient {
   }) async {
     final response = await _dio.post<Map<String, dynamic>>(
       '/models/$model:generateContent',
-      queryParameters: {'key': apiKey},
+      options: Options(headers: {'x-goog-api-key': apiKey}),
       data: {
         // System prompt terpisah dari isi percakapan (API Gemini mendukung).
         'systemInstruction': {

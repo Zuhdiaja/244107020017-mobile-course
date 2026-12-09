@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'app.dart';
+import 'core/app_log.dart';
 import 'core/format.dart';
 import 'core/telemetry.dart';
 import 'features/auth/data/datasources/api_errors.dart';
@@ -69,28 +70,30 @@ void main() async {
 
     await initFcmToken(
       onToken: (token) async {
-        // Token terpotong untuk bukti laporan (jangan token penuh).
-        // ignore: avoid_print
-        print('Mendaftarkan device, token FCM: ${maskSecret(token)}');
+        // Minggu 15 (SEC-003): token FCM adalah kredensial — nilainya dipotong
+        // lewat `maskSecret` DAN ditulis lewat `AppLog`, yang tidak menulis
+        // apa pun pada build release. Sebelumnya baris ini memakai `print`,
+        // yang tetap mencetak di APK rilis.
+        AppLog.debug('Mendaftarkan device, token FCM: ${maskSecret(token)}');
         try {
           // Kirim token ke backend (endpoint POST /devices).
           final res = await dio.post(
             '/devices',
             data: {'fcm_token': token, 'platform': 'android'},
           );
-          // ignore: avoid_print
-          print(
+          AppLog.debug(
             'FCM token terkirim ke backend (POST /devices): '
             'status ${res.statusCode}',
           );
         } on DioException catch (e) {
           // Backend memang belum ada (example-campus-api.test) -> error ini
           // DIHARAPKAN dan justru jadi bukti percobaan pengiriman.
-          // ignore: avoid_print
-          print('Gagal kirim token ke backend: ${mapDioException(e).message}');
+          AppLog.warn(
+            'Gagal kirim token ke backend',
+            error: mapDioException(e).message,
+          );
         } catch (e) {
-          // ignore: avoid_print
-          print('Gagal kirim token ke backend: $e');
+          AppLog.warn('Gagal kirim token ke backend', error: e);
         }
       },
     );
