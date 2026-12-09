@@ -1,7 +1,7 @@
 import 'package:firebase_messaging/firebase_messaging.dart';
-import 'package:flutter/foundation.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 
+import '../../../core/app_log.dart';
 import '../../../core/format.dart';
 
 final _local = FlutterLocalNotificationsPlugin();
@@ -40,7 +40,8 @@ Future<void> initLocalNotifications() async {
       // Klik banner foreground -> simpan payload DAN navigasi langsung.
       pendingDeepLink = response.payload;
       final route = response.payload;
-      debugPrint('[notif tap] payload=$route');
+      // Minggu 15: `AppLog` tidak menulis apa pun pada build release.
+      AppLog.debug('[notif tap] payload=$route');
       if (route != null && route.isNotEmpty) _navigate?.call(route);
     },
   );
@@ -77,7 +78,7 @@ Future<void> unsubscribeFromTopic() async {
 Future<void> firebaseMessagingBackgroundHandler(RemoteMessage message) async {
   // Jangan akses BuildContext / Riverpod di sini.
   // Tugasnya: catat / simpan ringan saja. Navigasi dilakukan saat klik.
-  debugPrint(
+  AppLog.debug(
     '[FCM background] id=${message.messageId} '
     'route=${message.data['route']}',
   );
@@ -95,7 +96,7 @@ void listenForeground(void Function(String route) go) {
   FirebaseMessaging.onMessage.listen((message) async {
     final route = routeFromMessage(message.data);
     // Diagnostik: lihat isi data payload yang benar-benar diterima.
-    debugPrint('[FCM foreground] data=${message.data} route=$route');
+    AppLog.debug('[FCM foreground] data=${message.data} route=$route');
     const androidDetails = AndroidNotificationDetails(
       'pengumuman',
       'Pengumuman Kampus',
@@ -114,7 +115,7 @@ void listenForeground(void Function(String route) go) {
 
   // Background -> diklik.
   FirebaseMessaging.onMessageOpenedApp.listen((message) {
-    debugPrint('[FCM opened] data=${message.data}');
+    AppLog.debug('[FCM opened] data=${message.data}');
     go(routeFromMessage(message.data));
   });
 }

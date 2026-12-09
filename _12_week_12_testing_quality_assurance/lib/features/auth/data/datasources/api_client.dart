@@ -1,10 +1,20 @@
 import 'package:dio/dio.dart';
 
+import '../../../../core/config.dart';
 import '../../domain/repositories/auth_repository.dart';
 import 'token_store.dart';
 
 Dio buildApiClient(TokenStore store, AuthRepository auth) {
-  final dio = Dio(BaseOptions(baseUrl: 'https://example-campus-api.test'));
+  final dio = Dio(
+    BaseOptions(
+      // Minggu 15 (SEC-005): alamat server datang dari konfigurasi build,
+      // bukan dari kode. Default-nya HTTPS sehingga build tanpa
+      // `--dart-define` pun tidak pernah mengirim token lewat HTTP biasa.
+      baseUrl: apiBaseUrl,
+      connectTimeout: const Duration(seconds: 15),
+      receiveTimeout: const Duration(seconds: 30),
+    ),
+  );
   dio.interceptors.add(
     InterceptorsWrapper(
       onRequest: (options, handler) async {

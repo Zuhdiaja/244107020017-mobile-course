@@ -19,8 +19,10 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # Minggu 13: build number dinaikkan (bukan versi aplikasi) karena tidak ada
 # perubahan perilaku; artefak CI harus bisa dibedakan dari snapshot Minggu 12.
 # Minggu 14: +3 = kandidat beta pertama yang membawa Crashlytics + Analytics.
+# Minggu 15: +4 = build dengan hardening keamanan (secure storage dipersempit,
+# API key di header, log bergerbang, manifest + network security config).
 # Nomor build tidak pernah diulang karena Google Play menolak versionCode bekas.
-version: 1.0.0+3
+version: 1.0.0+4
 
 environment:
   sdk: ^3.13.4

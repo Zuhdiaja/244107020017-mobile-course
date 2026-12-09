@@ -2,10 +2,32 @@
     <!-- Izin notifikasi untuk Android 13+ (API 33+): dialog runtime
          POST_NOTIFICATIONS muncul saat requestPermission() dipanggil. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <!--
+      Hardening Minggu 15 (SEC-002). Sebelumnya blok ini tidak punya satu pun
+      atribut keamanan, sehingga build rilis:
+
+      - `android:allowBackup` (default true) membiarkan `adb backup` dan
+        auto-backup Google menyalin isi folder aplikasi — termasuk file
+        SharedPreferences dan kunci yang dibungkus KeyStore — ke perangkat
+        atau akun lain. Sekarang dimatikan: sesi tidak ikut berpindah
+        perangkat, pengguna login ulang.
+      - `android:usesCleartextTraffic` belum diset, sehingga HTTP biasa masih
+        diizinkan pada API < 28 dan bergantung pada default pada API >= 28.
+        Sekarang ditolak eksplisit.
+      - `android:networkSecurityConfig` belum ada, sehingga tidak ada satu
+        titik untuk meninjau CA mana yang dipercaya. Sekarang menunjuk ke
+        res/xml/network_security_config.xml.
+      - `android:label` masih menyebut nama project Minggu 6; diganti nama
+        produk agar izin dan notifikasi yang dilihat pengguna tidak
+        menyesatkan.
+    -->
     <application
-        android:label="_06_week_6_authentication_security_fcm"
+        android:label="Campus Notify"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="false"
+        android:usesCleartextTraffic="false"
+        android:networkSecurityConfig="@xml/network_security_config">
         <activity
             android:name=".MainActivity"
             android:exported="true"
